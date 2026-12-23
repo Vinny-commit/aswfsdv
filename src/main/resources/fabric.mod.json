@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "minecraft_unrestricted",
+  "version": "${version}",
+  "name": "Minecraft Unrestricted",
+  "description": "Item browser, enchantment and item editing, player utilities, custom bosses with spawn eggs and a timed Boss Spawner block, and shulker box kits.",
+  "authors": ["Minecraft Unrestricted contributors"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.minecraftunrestricted.MinecraftUnrestricted"],
+    "client": ["com.minecraftunrestricted.client.ModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
